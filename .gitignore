@@ -1,0 +1,9 @@
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+dist/
+.DS_Store
